@@ -3,8 +3,8 @@ name: document-pipeline
 description: >
   Write a polished Markdown guide, spec, README, SOP, or other long-form
   document. Use when the desired output is durable documentation rather than
-  a cited research report or a short message. Triggers: write a guide, draft
-  a spec, document this, README, SOP, how-to, design doc, long-form write-up.
+  a cited research report. Triggers: write a guide, draft a spec, document
+  this, README, SOP, how-to, design doc, long-form write-up.
 ---
 
 # Document pipeline
@@ -13,7 +13,7 @@ Produce a polished Markdown document a reader can use without extra explanation.
 
 ## When to use
 
-Use this skill when the user wants a guide, specification, README, runbook, proposal, or other long-form document. If the user wants findings with sources, use `research-pipeline`. If they want a short email or announcement, use `communication-pipeline`.
+Use this skill when the user wants a guide, specification, README, runbook, proposal, or other long-form document. If the user wants findings with sources, use `research-pipeline`. If they want a generated image or `.mp4` video, use `media-pipeline`. If they want a prompt of the recent brainstorm for a clean instance, use `prompt-pipeline`.
 
 ## Steps
 

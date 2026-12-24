@@ -1,18 +1,19 @@
 ---
-name: code-pipeline
+name: edit-pipeline
 description: >
   Implement features, fixes, scripts, or refactors and verify the result.
   Use when the desired output is working code changes. Triggers: implement,
-  fix, bug, refactor, add a feature, write a script, patch, debug, code change.
+  fix, bug, refactor, add a feature, write a script, patch, debug, edit code,
+  code change.
 ---
 
-# Code pipeline
+# Edit pipeline
 
 Produce working code changes and verify them. Do not stop at a plan or an unverified patch.
 
 ## When to use
 
-Use this skill when the user wants software changed or created: a feature, bug fix, script, refactor, test, or configuration that must run.
+Use this skill when the user wants software changed or created: a feature, bug fix, script, refactor, test, or configuration that must run. If the user wants a generated image or `.mp4` video, use `media-pipeline`. If they want a prompt of the recent brainstorm for a clean instance, use `prompt-pipeline`.
 
 ## Steps
 
